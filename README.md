@@ -1,5 +1,12 @@
 Tested on Debian GNU/Linux sid (16 Aug. 2026)
 
+Will not work with G++-14, make sure to install ``g++-16`` and
+```
+sudo apt install libboost-ext-ut-dev
+```
+
+Install GNU Radio 4:
+
 ```
 git clone https://github.com/mormj/gr4-super
 cd gr4-super
@@ -8,6 +15,7 @@ cmake --build --preset release
 source build/release/activate.sh
 ```
 
+Install REST server:
 ```
 git clone https://github.com/mormj/gr4-control-plane
 cd gr4-control-plane
@@ -24,6 +32,7 @@ Using GNU Radio 4-backed scheduler catalog
 Listening on 0.0.0.0:8080
 ```
 
+Install user interface (requires a lot of NPM packages):
 ```
 git clone https://github.com/mormj/gr4-studio
 cd gr4-studio
@@ -41,6 +50,7 @@ results in
   ➜  press h + enter to show help
 ```
 
+Install the package template generator
 ```
 git clone https://github.com/TheWylieStCoyote/gr4_modtool
 cd gr4_modtool
