@@ -8,7 +8,7 @@ sudo apt install libboost-ext-ut-dev
 Install GNU Radio 4:
 
 ```
-git clone https://github.com/mormj/gr4-super
+git clone https://github.com/gnuradio/gnuradio4
 cd gr4-super
 cmake --preset release
 cmake --build --preset release
@@ -17,8 +17,8 @@ source build/release/activate.sh
 
 Install REST server:
 ```
-git clone https://github.com/mormj/gr4-control-plane
-cd gr4-control-plane
+git clone https://github.com/gnuradio/gnuradio4-control-plane
+cd gnuradio4-control-planehttps://github.com/gnuradio/gnuradio4-control-planehttps://github.com/gnuradio/gnuradio4-control-plane
 mkdir build
 cd build
 cmake ../
@@ -34,8 +34,8 @@ Listening on 0.0.0.0:8080
 
 Install user interface (requires a lot of NPM packages):
 ```
-git clone https://github.com/mormj/gr4-studio
-cd gr4-studio
+git clone https://github.com/gnuradio/gnuradio4-studio
+cd gnuradio4-studio
 vi package.json # remove references to electron in devDependencies
 npm install
 npm run dev
@@ -73,7 +73,7 @@ then compile with
 ```
 gr4_modtool build
 ```
-In case of failure, make sure ``source gr4-super/build/release/activate.sh`` was
+In case of failure, make sure ``source gnuradio4/build/release/activate.sh`` was
 applied on this terminal. After some time...
 ```
 [1/3] Building CXX object blocks/test/CMakeFiles/qa_SquareTest.dir/qa_SquareTest.cpp.o
