@@ -9,20 +9,14 @@ Install GNU Radio 4:
 
 ```
 git clone https://github.com/gnuradio/gnuradio4
-cd gr4-super
-cmake --preset release
-cmake --build --preset release
+cd gnuradio4
+cmake --preset full
+cmake --build --preset full
 source build/release/activate.sh
 ```
 
-Install REST server:
+Execute REST server:
 ```
-git clone https://github.com/gnuradio/gnuradio4-control-plane
-cd gnuradio4-control-planehttps://github.com/gnuradio/gnuradio4-control-planehttps://github.com/gnuradio/gnuradio4-control-plane
-mkdir build
-cd build
-cmake ../
-make
 ./gr4cp_server
 ```
 results in
@@ -34,9 +28,7 @@ Listening on 0.0.0.0:8080
 
 Install user interface (requires a lot of NPM packages):
 ```
-git clone https://github.com/gnuradio/gnuradio4-studio
-cd gnuradio4-studio
-vi package.json # remove references to electron in devDependencies
+vi src/gnuradio4-studio/package.json # remove references to electron in devDependencies
 npm install
 npm run dev
 ```
