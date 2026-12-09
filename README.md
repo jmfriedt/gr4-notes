@@ -1,3 +1,7 @@
+# GNU Radio 4 installation notes
+
+## Installing GNU Radio 4 and dependencies (studio)
+
 Tested on Debian GNU/Linux sid (16 Aug. 2026)
 
 Will not work with G++-14, make sure to install ``g++-16`` and
@@ -10,14 +14,16 @@ Install GNU Radio 4:
 ```
 git clone https://github.com/gnuradio/gnuradio4
 cd gnuradio4
+export ELECTRON_GET_USE_PROXY=1
+export GLOBAL_AGENT_HTTPS_PROXY=http://proxy:port   # tune to your setting if using a proxy
 cmake --preset full
 cmake --build --preset full
-source build/release/activate.sh
+source build/full/activate.sh
 ```
 
 Execute REST server:
 ```
-./gr4cp_server
+./install/full/bin/gr4cp_server
 ```
 results in
 ```
@@ -26,10 +32,9 @@ Using GNU Radio 4-backed scheduler catalog
 Listening on 0.0.0.0:8080
 ```
 
-Install user interface (requires a lot of NPM packages):
+Launch user interface (requires a lot of NPM packages):
 ```
-vi src/gnuradio4-studio/package.json # remove references to electron in devDependencies
-npm install
+cd src/gnuradio4-studio
 npm run dev
 ```
 results in
@@ -41,6 +46,10 @@ results in
   ➜  Network: http://192.168.4.12:5173/
   ➜  press h + enter to show help
 ```
+
+Connect the web browser to server:5173 to use GR4-studio
+
+## Custom OOT
 
 Install the package template generator
 ```
