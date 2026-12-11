@@ -53,7 +53,7 @@ Connect the web browser to server:5173 to use GR4-studio
 
 Install the package template generator
 ```
-git clone https://github.com/TheWylieStCoyote/gr4_modtool
+git clone https://github.com/gnuradio/gnuradio4-modtool
 cd gr4_modtool
 pip install -e "."
 cd
