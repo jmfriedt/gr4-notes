@@ -59,9 +59,6 @@ pip install -e "."
 cd
 gr4_modtool newmod --name jmftest  # Y to prepend gr4_ and all others
 cd gr4_jmftest
-```
-I have to edit ``CMakePresets.json`` and replace ``g++-14`` with ``g++-16``.
-```
 cmake --preset default && cmake --build --preset default
 gr4_modtool newblock --template sync # SquareTest and accept all
 ```
